@@ -1,0 +1,1 @@
+Put your real human voice MP3 recordings here. Use the exact filenames in ../../design/recording-script.csv. No voice files are bundled. The website displays the Vietnamese text when a recording is unavailable.

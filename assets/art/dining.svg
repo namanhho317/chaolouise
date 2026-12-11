@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 434 360" width="434" height="360" role="img" aria-labelledby="title">
+  <title id="title">Chào Louise — blob enjoying noodles</title>
+  <ellipse id="ground" cx="204" cy="322" rx="136" ry="22" fill="#C6E1C9" fill-opacity=".77"/>
+  <g id="mascot" stroke="#1766B5" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round">
+    <path id="left-arm" d="M83 187 Q57 202 51 176" fill="none"/>
+    <path id="body" d="M80 201 C75 156 104 111 138 87 C171 64 204 59 235 71 C284 87 314 129 329 173 C344 211 340 248 318 270 C305 284 287 290 263 293 L119 277 Z" fill="#FAF9F3"/>
+    <path id="right-arm" d="M333 192 Q347 199 353 181 L353 169" fill="none"/>
+    <path id="right-foot" d="M286 280 Q289 288 298 290" fill="none"/>
+    <g id="face" stroke="none" fill="#1766B5">
+      <ellipse cx="161" cy="146" rx="7.7" ry="9.1"/>
+      <ellipse cx="237" cy="145" rx="7.4" ry="8.8"/>
+      <path d="M184 168 Q200 184 216 166" fill="none" stroke="#1766B5" stroke-width="6.8" stroke-linecap="round"/>
+      <path d="M132 170 L142 171 M259 167 L270 164" stroke="#BED5E8" stroke-width="9" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="bowl" stroke="#1766B5" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <path id="bowl-interior" d="M45 225 C58 207 109 196 171 196 C235 196 291 207 303 224 C309 241 238 254 170 251 C109 250 54 242 45 225 Z" fill="#FAF9F3"/>
+    <g id="soup-and-noodles" fill="none" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M65 230 Q113 205 171 211 Q215 209 282 231 Q248 242 175 243 Q107 243 65 230 Z" fill="#F5F2CC" stroke="none"/>
+      <path d="M77 231 Q99 217 121 224 T162 218 M102 237 Q125 225 147 229 T189 220 M161 237 Q185 224 202 233 T243 228 M229 237 Q249 227 269 233" stroke="#E9D98B"/>
+      <path d="M88 229 Q106 224 117 226 M131 215 Q143 212 155 215 M177 230 Q194 223 209 228 M245 219 Q257 219 267 224" stroke="#A7D3B5"/>
+    </g>
+    <path id="bowl-front" d="M45 225 C44 266 83 296 123 309 Q132 311 140 318 C154 329 215 329 231 319 Q236 312 246 307 C281 292 302 265 303 224 C278 245 233 250 171 249 C111 249 64 242 45 225 Z" fill="#FAF9F3"/>
+    <g id="flower" transform="translate(182 283)" fill="#9FCDB0" stroke="none">
+      <ellipse cy="-12" rx="7" ry="11"/>
+      <ellipse cy="-12" rx="7" ry="11" transform="rotate(72)"/>
+      <ellipse cy="-12" rx="7" ry="11" transform="rotate(144)"/>
+      <ellipse cy="-12" rx="7" ry="11" transform="rotate(216)"/>
+      <ellipse cy="-12" rx="7" ry="11" transform="rotate(288)"/>
+      <circle r="6" fill="#F2D978"/>
+    </g>
+  </g>
+  <g id="chopsticks" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M238 199 Q309 163 379 125 Q387 122 389 129 Q391 135 383 139 L244 205 Z" fill="#F6E39B" stroke="#1766B5" stroke-width="5.8"/>
+    <path d="M240 209 Q318 176 384 150 Q392 147 394 154 Q396 159 388 164 L245 214 Z" fill="#F6E39B" stroke="#1766B5" stroke-width="5.8"/>
+  </g>
+  <g id="lifted-noodles" stroke="#E9CE70" stroke-width="4.2" fill="none" stroke-linecap="round">
+    <path d="M237 194 Q229 205 216 213 Q207 220 193 224 M249 194 Q237 209 229 215 Q222 221 213 230 M258 200 Q244 210 240 220 Q236 228 240 235"/>
+    <path d="M231 200 Q221 207 216 216 Q209 223 199 227" stroke="#FFF4C4" stroke-width="2.4"/>
+  </g>
+  <g id="steam" fill="none" stroke="#1766B5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M321 71 C331 61 315 57 321 47 C326 39 337 33 338 24"/>
+    <path d="M347 93 C360 85 350 77 360 69 C368 63 377 62 377 51"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 480 228 207" role="img" aria-label="Out &amp; About icon — tote bag">
+<title>Out &amp; About icon — tote bag</title>
+  <ellipse id="shadow" cx="114" cy="653" rx="102" ry="24" fill="#C6E1C9" opacity=".85"/>
+  <g id="tote" stroke="#1766B5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path id="bag-body" d="M59 553 L164 552 L168 627 Q169 647 151 648 L77 649 Q54 647 55 624 Z" fill="#FCFAF3"/>
+    <path id="handle" d="M82 561 C82 532 91 501 111 501 C131 501 139 530 140 561" fill="none"/>
+    <g id="flower" transform="translate(111 600)" stroke="none">
+      <ellipse cy="-13" rx="8" ry="12" fill="#EBAFA9"/>
+      <ellipse cy="-13" rx="8" ry="12" transform="rotate(72)" fill="#F2C69C"/>
+      <ellipse cy="-13" rx="8" ry="12" transform="rotate(144)" fill="#F1CB91"/>
+      <ellipse cy="-13" rx="8" ry="12" transform="rotate(216)" fill="#EBAFA9"/>
+      <ellipse cy="-13" rx="8" ry="12" transform="rotate(288)" fill="#F1B7A2"/>
+      <circle r="6.5" fill="#F9F3CC"/>
+    </g>
+  </g>
+</svg>

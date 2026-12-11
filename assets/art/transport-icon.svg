@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 254" width="274" height="254" role="img" aria-labelledby="title">
+<title id="title">Chào Louise — Getting around blob</title>
+<g stroke="#1766b5" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round">
+  <g id="wheels" fill="#faf9f3">
+    <path d="M42 207 Q39 234 61 235 Q85 234 85 207Z"/><path d="M197 207 Q196 234 219 234 Q241 233 242 207Z"/>
+    <path d="M52 209 Q52 222 63 222 Q73 221 75 209 M208 209 Q209 222 219 222 Q229 221 232 209" fill="none" stroke="#76b8b7" stroke-width="3.5"/>
+  </g>
+  <path id="seat" fill="#1766b5" d="M166 161 Q195 161 217 160 Q226 160 227 167 L226 173 L161 173Z"/>
+  <path id="scooter-frame" fill="#faf9f3" d="M31 207 C32 193 40 183 57 178 L70 152 L83 152 L87 174 Q92 192 109 193 L165 193 Q178 192 180 178 L175 170 Q205 168 222 174 Q244 183 250 206 L249 210 L32 210Z"/>
+  <path id="footboard" d="M85 174 Q86 185 99 194 L170 194 Q180 193 180 181" fill="none"/>
+  <path id="rear-arm" d="M218 126 Q229 132 238 122 L234 134 Q228 132 218 126" fill="#faf9f3" stroke-width="3.5"/>
+  <path id="left-arm" d="M87 113 Q75 127 66 107" fill="none" stroke-width="3.8"/>
+  <path id="body" fill="#faf9f3" d="M85 83 Q96 55 139 53 Q186 51 209 84 Q224 104 221 133 Q218 162 186 168 Q149 175 116 165 Q84 154 83 130 Q81 101 85 83Z"/>
+  <path id="leg" fill="none" d="M116 166 Q119 177 108 185"/>
+  <g id="face" stroke="none" fill="#1766b5"><ellipse cx="107" cy="93" rx="4.7" ry="6.1"/><ellipse cx="146" cy="93" rx="4.7" ry="6.1"/><ellipse cx="99" cy="107" rx="4.7" ry="3" fill="#bcd2e8"/><ellipse cx="160" cy="107" rx="6.1" ry="3.2" fill="#bcd2e8"/></g>
+  <path id="smile" d="M119 106 Q126 118 134 106" fill="none" stroke-width="3.6"/>
+  <g id="helmet">
+    <path d="M77 79 C87 48 105 19 146 20 C189 17 221 43 231 83 Q198 82 171 79 Q118 74 77 79Z" fill="#faf9f3"/>
+    <path d="M218 82 Q233 83 229 91 L224 96" fill="#faf9f3" stroke-width="3.3"/>
+    <path d="M88 80 Q151 74 228 85" fill="none" stroke-width="3"/>
+    <g stroke="none" fill="#a7d3bf"><path d="M101 54 Q105 47 110 49 Q119 53 119 59 Q116 68 108 67 Q98 62 101 54Z"/><path fill="#e4f1e6" d="M107 54 Q110 52 113 56 L109 61 L106 57Z"/><ellipse cx="133" cy="53" rx="6" ry="10" transform="rotate(22 133 53)" opacity=".38"/></g>
+  </g>
+  <path id="front-arm" d="M109 125 Q100 143 81 144" fill="none"/>
+  <path id="handlebar" d="M70 157 Q62 156 62 148 Q63 141 73 142 L82 145 Q89 152 81 158Z" fill="#faf9f3" stroke-width="4"/>
+  <path id="handle" d="M70 150 L79 150" stroke="#76b8b7" stroke-width="3"/>
+</g>
+</svg>

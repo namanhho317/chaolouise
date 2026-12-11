@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="220" viewBox="0 0 368 220" fill="none">
+  <!-- Soft, irregular watercolor-like ground, kept entirely vector. -->
+  <g fill="#c9dfbf">
+    <path opacity=".55" d="M66 198c9-5 24-6 36-9l25 1 23-5 24 3 25-2 26 3 23-1 25 5 26 2 16 6-10 6-29 3-26 1-26 4-30-2-25 1-27-3-27 1-20-5-18-2z"/>
+    <path opacity=".38" d="m78 193 18 2 12-7 19 6 24-4 24 4 24-5 24 7 19-4 25 7 21-1 12 6-25 3-18-3-26 5-26-4-20 5-25-5-21 2-18-5-22 2-15-5-13 1z"/>
+    <path opacity=".4" d="m65 201 8-3 7 4-8 3zm22-13 7-2 4 3-8 2zm209 17 9-4 7 3-7 4zm-29-20 8 2-3 3-8-2z"/>
+  </g>
+  <g stroke="#2672b8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M89 120c-16 5-26 0-30-15m222-19c15-4 21-16 22-32"/>
+    <path d="M145 177c-9 15-15 25-29 23m116-21c10 14 18 23 31 18"/>
+    <path d="M188 14c-46-1-84 28-97 72-11 34-8 62 13 79 18 15 48 19 82 18 36 0 64-5 81-24 20-22 20-55 9-83-15-38-48-62-88-62z" fill="#f7f6f0"/>
+    <path d="m317 26 9-19m7 34 22-16m-10 37 20-3"/>
+  </g>
+  <ellipse cx="160" cy="81" rx="5.5" ry="7" fill="#2672b8" transform="rotate(8 160 81)"/>
+  <ellipse cx="217" cy="76" rx="5.5" ry="7" fill="#2672b8" transform="rotate(8 217 76)"/>
+  <path d="M178 96c5 11 18 13 26 0" stroke="#2672b8" stroke-width="5" stroke-linecap="round"/>
+  <path d="m134 100 11 2m89-8 10-4" stroke="#bfcfe7" stroke-width="5" stroke-linecap="round"/>
+  <path d="M22 8c-1 12-5 17-16 19 11 2 15 7 16 19 2-12 6-17 18-19-12-2-16-7-18-19z" fill="#fff1b4" stroke="#e8c565" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

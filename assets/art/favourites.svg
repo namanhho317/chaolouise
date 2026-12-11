@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="362" viewBox="0 0 448 362" role="img" aria-labelledby="title">
+  <title id="title">Chào Louise! — Favourites mascot</title>
+  <g id="mascot" stroke="#1766B5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g id="limbs" fill="none">
+      <path d="M74 198 C56 200 38 189 32 169"/>
+      <path d="M375 181 C393 179 408 163 411 147"/>
+      <path d="M159 292 C153 310 140 328 116 326"/>
+      <path d="M297 295 C310 313 321 328 337 325"/>
+    </g>
+    <path id="body" fill="#FAF9F3" d="M72 177 C82 127 117 77 164 52 C184 42 208 39 229 40 C273 39 313 65 341 102 C369 139 383 179 375 220 C367 260 336 287 299 300 C267 311 233 313 206 312 C165 312 126 297 100 271 C76 247 64 215 72 177 Z"/>
+    <g id="face" stroke="none" fill="#1766B5">
+      <ellipse cx="179" cy="139" rx="8.4" ry="10.2" transform="rotate(-5 179 139)"/>
+      <ellipse cx="268" cy="135" rx="8.3" ry="10.1" transform="rotate(4 268 135)"/>
+      <path d="M144 164 Q151 166 159 168 M294 165 Q301 162 309 160" fill="none" stroke="#BDD4E9" stroke-width="11" stroke-linecap="round"/>
+      <path d="M207 164 C217 178 233 179 243 163" fill="none" stroke="#1766B5" stroke-width="7.5" stroke-linecap="round"/>
+    </g>
+    <path id="heart" fill="#F9CF83" d="M229 222 C213 202 198 194 182 195 C154 195 138 214 137 239 C136 270 161 295 186 314 C202 326 215 335 228 340 C251 326 273 312 292 293 C312 273 324 253 320 229 C317 207 299 194 276 195 C256 195 241 204 229 222 Z"/>
+    <g id="hugging-arms" fill="none" stroke-width="8">
+      <path d="M117 234 C126 247 139 254 157 255"/>
+      <path d="M340 234 C329 248 316 254 300 256"/>
+    </g>
+  </g>
+</svg>

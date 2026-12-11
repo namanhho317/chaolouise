@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 220 196" role="img" aria-label="Dining icon — bowl and chopsticks">
+<title>Dining icon — bowl and chopsticks</title>
+  <ellipse id="shadow" cx="117" cy="172" rx="97" ry="21" fill="#C6E1C9" opacity=".85"/>
+  <g id="bowl" stroke="#1766B5" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <path id="bowl-body" d="M35 99 C35 129 48 151 77 165 L77 171 Q111 180 144 171 L144 165 C173 153 187 127 188 99 Z" fill="#FCFAF3"/>
+    <ellipse id="rim" cx="112" cy="98" rx="76" ry="17" fill="#FCFAF3"/>
+    <g id="noodles" fill="none" stroke="#E9D98F" stroke-width="3.2">
+      <path d="M78 104 Q91 96 103 102 T130 101 M97 104 Q109 94 121 101 T151 101"/>
+    </g>
+    <g id="chopsticks" stroke-width="4.6">
+      <path d="M151 55 L178 22 Q182 17 186 22 Q189 25 185 30 L156 61" fill="#F6E39B"/>
+      <path d="M167 65 L200 36 Q204 32 208 37 Q210 40 205 45 L174 71" fill="#F6E39B"/>
+      <path d="M153 58 L121 101 M171 68 L140 101" stroke="#EACB69" stroke-width="5.6"/>
+    </g>
+    <g id="flower" transform="translate(112 140)" stroke="none" fill="#A9C9DA">
+      <ellipse cy="-9" rx="5.5" ry="9"/><ellipse cy="-9" rx="5.5" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="5.5" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="5.5" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="5.5" ry="9" transform="rotate(288)"/><circle r="5.5" fill="#F2D77D"/>
+    </g>
+  </g>
+</svg>

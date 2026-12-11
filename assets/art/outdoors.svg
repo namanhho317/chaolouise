@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294 246" width="294" height="246" role="img" aria-labelledby="title">
+<title id="title">Chào Louise — Out and about blob</title>
+<g stroke="#1766b5" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round">
+  <g id="limbs" fill="none">
+    <path d="M60 145 Q42 151 36 131"/>
+    <path d="M101 188 Q94 208 80 209"/>
+    <path d="M166 190 Q173 207 185 209"/>
+  </g>
+  <path id="body" fill="#faf9f3" d="M59 125 C65 91 94 67 132 65 C175 59 201 84 213 119 C231 165 199 193 152 196 C111 198 69 188 59 155 C55 145 56 135 59 125Z"/>
+  <g id="face" stroke="none" fill="#1766b5"><ellipse cx="117" cy="108" rx="5" ry="6.2"/><ellipse cx="163" cy="105" rx="5" ry="6.2"/></g>
+  <path id="smile" d="M131 122 Q143 136 154 120" fill="none" stroke-width="3.9"/>
+  <g id="conical-hat">
+    <path fill="#fff8d5" d="M25 118 Q58 99 105 86 L216 66 L198 81 Q139 75 25 118Z"/>
+    <path fill="#f9e7a3" d="M25 118 Q58 75 109 21 Q113 17 120 22 L218 65 Q168 73 121 87 Q69 102 25 118Z"/>
+    <path d="M40 105 Q85 80 136 72" fill="none" stroke="#fff3c7" stroke-width="3.5" opacity=".7"/>
+  </g>
+  <path id="raised-hand" d="M212 119 Q213 110 220 108 Q228 107 231 115 Q233 124 226 125 Q221 125 220 121" fill="#faf9f3" stroke-width="3.7"/>
+  <g id="tote-bag">
+    <path d="M197 155 L201 135 Q206 113 221 115 Q238 116 241 146" fill="none"/>
+    <path fill="#faf9f3" d="M186 157 Q185 153 191 152 L250 142 Q255 141 257 146 L269 194 Q272 207 258 211 L212 220 Q200 222 196 210Z"/>
+    <g id="flower" stroke="none" fill="#b8cbd3" transform="translate(227 180)">
+      <ellipse cy="-9" rx="6" ry="10" transform="rotate(-8)"/><ellipse cy="-9" rx="6" ry="10" transform="rotate(64)"/><ellipse cy="-9" rx="6" ry="10" transform="rotate(136)"/><ellipse cy="-9" rx="6" ry="10" transform="rotate(208)"/><ellipse cy="-9" rx="6" ry="10" transform="rotate(280)"/><circle r="5.5" fill="#f2df9b"/>
+    </g>
+  </g>
+</g>
+</svg>
