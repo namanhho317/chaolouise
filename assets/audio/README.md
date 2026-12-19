@@ -1,1 +1,1 @@
-Put your real human voice MP3 recordings here. Use the exact filenames in ../../design/recording-script.csv. No voice files are bundled. The website displays the Vietnamese text when a recording is unavailable.
+Voice recordings (M4A/AAC) live here. Each file is named after its phrase ID, all lowercase, e.g. `quick-help.m4a`; see ../../design/recording-script.csv for the full list. phrases.js points to these paths. The website shows the Vietnamese text when a recording is missing.
