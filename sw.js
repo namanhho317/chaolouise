@@ -1,4 +1,4 @@
-const CACHE='chao-louise-v10-favourites-art';
+const CACHE='chao-louise-v11-m4a-audio';
 const CORE=['./','./index.html','./style.css','./app.js','./phrases.js','./manifest.webmanifest',...['logo','star','welcome','dining','transport','outdoors','favourites','speaking'].map(n=>'./assets/art/'+n+'.webp'),...['app-icon-192.png','app-icon-512.png','apple-touch-icon.png'].map(n=>'./assets/art/'+n)];
 CORE.push('./assets/poppins-light.ttf','./assets/heading-handwritten.ttf',...['logo','welcome','dining','transport','outdoors','dining-icon','transport-icon','outdoors-icon','favourites'].map(n=>'./assets/art/'+n+'.svg'));
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
